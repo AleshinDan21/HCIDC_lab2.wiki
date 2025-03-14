@@ -58,7 +58,7 @@
 </ol>
 <p align="center"><strong>Артефакты выполнения</strong></p>
 <ol>
-    <li> Создание <a href="https://www.figma.com/design/Fy2DI2o9JDMgeoRe0a0BAg/Lab-2?node-id=108-4&p=f&t=FX2e6kLfIFHJVQKK-0" target="_blank"> макета </a> в Figma </li>
+    <li> Создание <a href="https://clck.ru/3HRxhU" target="_blank"> прототипа </a> в Figma </li>
     <li>Поиск способа быстрого переноса макета из Figma в Python</li>
     <li>Подготовка объектов в Figma для переноса в Python, посредством программы <strong> Drag&Drop </strong></li>
     <li>Добавление логики программы</li>
