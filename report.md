@@ -71,7 +71,7 @@
 <p align="left">Создание второй страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/second_page.py" target="_blank"> код </a></p>
 
 <p align="left">Создание третьей страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/third_page.py" target="_blank"> код </a></p>
-
+<img src="" alt="Реализация 3-ей страницы">
 <p align="left">Создание четвертой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/fourth_page.py" target="_blank"> код </a></p>
 
 <p align="left">Создание пятой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/five_page.py" target="_blank"> ссылка </a></p>
