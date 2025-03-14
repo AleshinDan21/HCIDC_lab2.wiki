@@ -58,7 +58,7 @@
 </ol>
 <p align="center"><strong>Артефакты выполнения</strong></p>
 <ol>
-    <li> Разработка технического задания</p>
+    <li> Разработка <a href="https://docs.google.com/document/d/1quddWJQSZkWgfFkpCokCTrbHFZOlfOkQxzWNkU7bnKQ/edit?tab=t.0" target="_blank"> технического задания</a></p>
     <li> Создание <a href="https://clck.ru/3HRxhU" target="_blank"> прототипа </a> в Figma </li>
     <li>Поиск способа быстрого переноса макета из Figma в Python</li>
     <li>Подготовка объектов в Figma для переноса в Python, посредством программы <strong> Drag&Drop </strong></li>
@@ -67,19 +67,37 @@
 </ol>
 <br>
 <p align="left">Создание главной страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/first_page.py" target="_blank"> код </a></p>
-<img src="https://www.zlatmax.ru/images/stilm-0163/nozh-ohotnichiy-ns-40-x50crmov15-berezovyy-kap-tekstolit-foto-02.jpg" alt="Пример изображения">
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Main.png" alt="Реализация главной страницы" width="440" height="960">
+
+<br>
+<br>
 <p align="left">Создание второй страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/second_page.py" target="_blank"> код </a></p>
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Messenger.png" alt="Реализация второй страницы" width="440" height="960">
 
+<br>
+<br>
 <p align="left">Создание третьей страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/third_page.py" target="_blank"> код </a></p>
-<img src="" alt="Реализация 3-ей страницы">
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Chat.png" alt="Реализация 3-ей страницы" width="440" height="960">
+
+<br>
+<br>
 <p align="left">Создание четвертой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/fourth_page.py" target="_blank"> код </a></p>
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Messenger-2.png" alt="Реализация 4-ой страницы" width="440" height="960">
 
+<br>
+<br>
 <p align="left">Создание пятой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/five_page.py" target="_blank"> ссылка </a></p>
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Messenger-1.png" alt="Реализация 5-ой страницы" width="440" height="960">
 
+<br>
+<br>
 <p align="left">Создание шестой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/six_page.py" target="_blank"> код </a></p>
+<img src="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images/Messenger-3.png" alt="Реализация 6-ой страницы" width="440" height="960">
 
+<br>
+<br>
 <p align="left">Папка с материалами <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/assets" target="_blank"> ссылка </a></p>
-
+<p align="left">Папка с изображениями <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/images" target="_blank"> ссылка </a></p>
 <br>
 <p align="center"><strong>Использование GAI</strong></p>
 <p align="left"> В ходе работы мы минимально применяли инструменты на основе искуственного интеллекта. Единственной задачей которую он решил было правильное отображение поля ввода на станице номер 3. C поставленной задачей ChatGPT справился успешно.</p>
