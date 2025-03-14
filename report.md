@@ -58,6 +58,7 @@
 </ol>
 <p align="center"><strong>Артефакты выполнения</strong></p>
 <ol>
+    <li> Разработка технического задания</p>
     <li> Создание <a href="https://clck.ru/3HRxhU" target="_blank"> прототипа </a> в Figma </li>
     <li>Поиск способа быстрого переноса макета из Figma в Python</li>
     <li>Подготовка объектов в Figma для переноса в Python, посредством программы <strong> Drag&Drop </strong></li>
@@ -65,17 +66,17 @@
     <li>Тестирование</li>
 </ol>
 <br>
-<p align="left">Создание главной страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/first_page.py" target="_blank"> ссылка </a></p>
+<p align="left">Создание главной страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/first_page.py" target="_blank"> код </a></p>
+<img src="https://www.zlatmax.ru/images/stilm-0163/nozh-ohotnichiy-ns-40-x50crmov15-berezovyy-kap-tekstolit-foto-02.jpg" alt="Пример изображения">
+<p align="left">Создание второй страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/second_page.py" target="_blank"> код </a></p>
 
-<p align="left">Создание второй страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/second_page.py" target="_blank"> ссылка </a></p>
+<p align="left">Создание третьей страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/third_page.py" target="_blank"> код </a></p>
 
-<p align="left">Создание третьей страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/third_page.py" target="_blank"> ссылка </a></p>
-
-<p align="left">Создание четвертой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/fourth_page.py" target="_blank"> ссылка </a></p>
+<p align="left">Создание четвертой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/fourth_page.py" target="_blank"> код </a></p>
 
 <p align="left">Создание пятой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/five_page.py" target="_blank"> ссылка </a></p>
 
-<p align="left">Создание шестой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/six_page.py" target="_blank"> ссылка </a></p>
+<p align="left">Создание шестой страницы приложения <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/six_page.py" target="_blank"> код </a></p>
 
 <p align="left">Папка с материалами <a href="https://github.com/AleshinDan21/HCIDC_lab2/blob/master/assets" target="_blank"> ссылка </a></p>
 
